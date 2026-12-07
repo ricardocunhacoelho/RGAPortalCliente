@@ -1,5 +1,5 @@
 .oportunidades-page {
-    background: #f5f7fa;
+    background: var(--light);
     min-height: calc(100vh - 60px);
 }
 
@@ -22,12 +22,12 @@
     margin: 0;
     font-size: 29px;
     font-weight: 700;
-    color: #101828;
+    color: var(--dark);
 }
 
 .page-header-row p {
     margin: 7px 0 0;
-    color: #667085;
+    color: var(--muted);
     font-size: 15px;
 }
 
@@ -45,8 +45,8 @@
 .search-box {
     width: 270px;
     height: 43px;
-    background: #fff;
-    border: 1px solid #d9dee7;
+    background: var(--surface);
+    border: 1px solid var(--border);
     border-radius: 7px;
 
     display: flex;
@@ -56,7 +56,7 @@
 }
 
 .search-box i {
-    color: #667085;
+    color: var(--muted);
     font-size: 14px;
 }
 
@@ -67,17 +67,17 @@
     padding: 0 9px;
 
     font-size: 13px;
-    color: #344054;
+    color: var(--secondary);
 }
 
 .search-box input::placeholder {
-    color: #98a2b3;
+    color: var(--muted);
 }
 
 .clear-search {
     border: 0;
     background: transparent;
-    color: #98a2b3;
+    color: var(--muted);
 }
 
 
@@ -87,9 +87,9 @@
 
 .btn-nova {
     height: 43px;
-    background: #08285c;
-    border: 1px solid #08285c;
-    color: #fff;
+    background: var(--primary);
+    border: 1px solid var(--primary);
+    color: var(--on-primary);
 
     padding: 0 18px;
     border-radius: 7px;
@@ -99,8 +99,8 @@
 }
 
 .btn-nova:hover {
-    background: #0b3474;
-    color: #fff;
+    background: var(--primary-hover);
+    color: var(--on-primary);
 }
 
 .btn-nova i {
@@ -111,15 +111,15 @@
     width: 43px;
     height: 43px;
 
-    background: #fff;
-    border: 1px solid #d9dee7;
-    color: #344054;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--secondary);
 
     border-radius: 7px;
 }
 
 .btn-filtros:hover {
-    background: #f8fafc;
+    background: var(--light);
 }
 
 
@@ -136,7 +136,7 @@
 }
 
 .filtro-info {
-    color: #667085;
+    color: var(--muted);
     font-size: 13px;
 }
 
@@ -149,23 +149,23 @@
 
     padding: 0 14px;
 
-    background: #fff;
-    border: 1px solid #d9dee7;
+    background: var(--surface);
+    border: 1px solid var(--border);
     border-radius: 7px;
 
     font-size: 13px;
-    color: #667085;
+    color: var(--muted);
 }
 
 .agrupar-box strong {
-    color: #101828;
+    color: var(--dark);
     font-weight: 600;
 }
 
 .agrupar-box i {
     margin-left: 10px;
     font-size: 11px;
-    color: #667085;
+    color: var(--muted);
 }
 
 
@@ -189,9 +189,9 @@
     width: 285px;
     min-width: 285px;
 
-    background: #f8fafc;
+    background: var(--light);
 
-    border: 1px solid #e4e7ec;
+    border: 1px solid var(--border);
     border-radius: 10px;
 
     overflow: hidden;
@@ -203,12 +203,12 @@
    ============================== */
 
 .column-header {
-    background: #fff;
+    background: var(--surface);
 
     padding: 16px 16px 13px;
 
-    border-top: 4px solid #1b3157;
-    border-bottom: 1px solid #e4e7ec;
+    border-top: 4px solid var(--primary);
+    border-bottom: 1px solid var(--border);
 }
 
 .column-title-row {
@@ -218,7 +218,7 @@
 }
 
 .column-title {
-    color: #101828;
+    color: var(--dark);
 
     font-size: 14px;
     font-weight: 700;
@@ -227,14 +227,14 @@
 }
 
 .column-title span {
-    color: #667085;
+    color: var(--muted);
     font-weight: 500;
 }
 
 .column-value {
     margin-top: 7px;
 
-    color: #087443;
+    color: var(--success);
 
     font-size: 15px;
     font-weight: 700;
@@ -250,7 +250,7 @@
 
     min-height: 430px;
 
-    background: #f8fafc;
+    background: var(--light);
 }
 
 
@@ -259,9 +259,9 @@
    ============================== */
 
 .opportunity-card {
-    background: #fff;
+    background: var(--surface);
 
-    border: 1px solid #e4e7ec;
+    border: 1px solid var(--border);
     border-radius: 9px;
 
     padding: 14px;
@@ -279,9 +279,9 @@
 .opportunity-card:hover {
     transform: translateY(-1px);
 
-    border-color: #cbd5e1;
+    border-color: var(--border);
 
-    box-shadow: 0 4px 12px rgba(16, 24, 40, .08);
+    box-shadow: 0 4px 12px color-mix(in srgb, var(--dark) 08%, transparent);
 }
 
 
@@ -307,8 +307,8 @@
     align-items: center;
     justify-content: center;
 
-    background: #e8f0ff;
-    color: #1d4ed8;
+    background: var(--primary-light);
+    color: var(--primary);
 
     font-size: 11px;
     font-weight: 700;
@@ -320,7 +320,7 @@
 }
 
 .company-name {
-    color: #101828;
+    color: var(--dark);
 
     font-size: 13px;
     font-weight: 700;
@@ -333,7 +333,7 @@
 .opportunity-title {
     margin-top: 4px;
 
-    color: #667085;
+    color: var(--muted);
 
     font-size: 11px;
 
@@ -359,15 +359,15 @@
 }
 
 .probabilidade-alta {
-    background: #16a34a;
+    background: var(--success);
 }
 
 .probabilidade-media {
-    background: #f59e0b;
+    background: var(--warning);
 }
 
 .probabilidade-baixa {
-    background: #dc2626;
+    background: var(--danger);
 }
 
 
@@ -390,13 +390,13 @@
 
     min-width: 0;
 
-    color: #667085;
+    color: var(--muted);
 
     font-size: 11px;
 }
 
 .seller i {
-    color: #667085;
+    color: var(--muted);
 }
 
 .seller span {
@@ -408,7 +408,7 @@
 }
 
 .opportunity-value {
-    color: #101828;
+    color: var(--dark);
     font-size: 12px;
     white-space: nowrap;
 }
@@ -427,7 +427,7 @@
     align-items: center;
     justify-content: center;
 
-    color: #98a2b3;
+    color: var(--muted);
 
     font-size: 12px;
 }
@@ -446,13 +446,13 @@
     width: 100%;
 
     border: 0;
-    border-top: 1px solid #e4e7ec;
+    border-top: 1px solid var(--border);
 
     background: transparent;
 
     padding: 13px 0;
 
-    color: #344054;
+    color: var(--secondary);
 
     font-size: 12px;
     font-weight: 600;
@@ -461,7 +461,7 @@
 }
 
 .ver-mais:hover {
-    color: #08285c;
+    color: var(--primary);
 }
 
 
@@ -472,9 +472,9 @@
 .kanban-summary {
     margin-top: 18px;
 
-    background: #fff;
+    background: var(--surface);
 
-    border: 1px solid #e4e7ec;
+    border: 1px solid var(--border);
     border-radius: 9px;
 
     min-height: 60px;
@@ -504,7 +504,7 @@
     align-items: center;
     gap: 8px;
 
-    color: #475467;
+    color: var(--secondary);
 
     font-size: 12px;
 }
@@ -517,15 +517,15 @@
 }
 
 .legend-dot.alta {
-    background: #16a34a;
+    background: var(--success);
 }
 
 .legend-dot.media {
-    background: #f59e0b;
+    background: var(--warning);
 }
 
 .legend-dot.baixa {
-    background: #dc2626;
+    background: var(--danger);
 }
 
 
@@ -538,7 +538,7 @@
     align-items: center;
     gap: 30px;
 
-    color: #667085;
+    color: var(--muted);
 
     font-size: 12px;
 }
@@ -546,11 +546,11 @@
 .summary-values strong {
     margin-left: 5px;
 
-    color: #101828;
+    color: var(--dark);
 }
 
 .summary-values .total-value {
-    color: #1554c0;
+    color: var(--primary);
     font-size: 14px;
 }
 
@@ -567,11 +567,11 @@
     justify-content: center;
     gap: 10px;
 
-    color: #667085;
+    color: var(--muted);
 }
 
 .loading-container i {
-    color: #08285c;
+    color: var(--primary);
 }
 
 
@@ -625,14 +625,14 @@
 .cdk-drag-preview {
     box-sizing: border-box;
 
-    background: #fff;
+    background: var(--surface);
 
-    border: 1px solid #d0d5dd;
+    border: 1px solid var(--border);
     border-radius: 9px;
 
     padding: 14px;
 
-    box-shadow: 0 12px 24px rgba(16, 24, 40, .18);
+    box-shadow: 0 12px 24px color-mix(in srgb, var(--dark) 18%, transparent);
 
     opacity: .95;
 
@@ -656,7 +656,7 @@
 
 /* Coluna que está recebendo o card */
 .column-body.cdk-drop-list-receiving {
-    background: #eef4ff;
+    background: var(--primary-light);
 
     border-radius: 8px;
 
@@ -688,8 +688,8 @@
    ============================== */
 
 .opportunity-card.oportunidade-promocao {
-    border-color: #f5a000;
-    box-shadow: 0 0 0 1px rgba(245, 160, 0, .10);
+    border-color: var(--warning);
+    box-shadow: 0 0 0 1px var(--warning-light);
 }
 
 .promocao-badge {
@@ -704,8 +704,8 @@
 
     border-radius: 5px;
 
-    background: rgba(245, 160, 0, .12);
-    color: #b36f00;
+    background: var(--warning-light);
+    color: var(--warning);
 
     font-size: 9px;
     font-weight: 700;

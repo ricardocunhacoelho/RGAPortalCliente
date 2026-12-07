@@ -98,7 +98,7 @@ var abp = abp || {};
             title,
             Object.assign(
                 {
-                    background: '#34bfa3',
+                    background: 'var(--success)',
                     customClass: {
                         icon: 'fas fa-check-circle',
                     },
@@ -115,7 +115,7 @@ var abp = abp || {};
             title,
             Object.assign(
                 {
-                    background: '#36a3f7',
+                    background: 'var(--info)',
                     customClass: {
                         icon: 'fas fa-info-circle',
                     },
@@ -132,7 +132,7 @@ var abp = abp || {};
             title,
             Object.assign(
                 {
-                    background: '#ffb822',
+                    background: 'var(--warning)',
                     customClass: {
                         icon: 'fas fa-exclamation-triangle',
                     },
@@ -149,7 +149,7 @@ var abp = abp || {};
             title,
             Object.assign(
                 {
-                    background: '#f4516c',
+                    background: 'var(--danger)',
                     customClass: {
                         icon: 'fas fa-exclamation-circle',
                     },

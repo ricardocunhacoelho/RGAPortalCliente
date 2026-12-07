@@ -39,7 +39,8 @@ export class StatusNegociacaoDialogComponent
     statusSelecionado: StatusNegociacaoDto | null = null;
 
     nome = '';
-    cor = '#2563eb';
+    private readonly corPadrao = getComputedStyle(document.documentElement).getPropertyValue('--primary').trim();
+    cor = this.corPadrao;
     ativo = true;
     ganho = false;
     perdido = false;
@@ -73,7 +74,7 @@ export class StatusNegociacaoDialogComponent
         this.statusSelecionado = null;
 
         this.nome = '';
-        this.cor = '#2563eb';
+        this.cor = this.corPadrao;
         this.ativo = true;
         this.ganho = false;
         this.perdido = false;
@@ -86,7 +87,7 @@ export class StatusNegociacaoDialogComponent
         this.statusSelecionado = item;
 
         this.nome = item.nome || '';
-        this.cor = item.cor || '#2563eb';
+        this.cor = item.cor || this.corPadrao;
         this.ativo = item.ativo;
         this.ganho = item.ganho;
         this.perdido = item.perdido;

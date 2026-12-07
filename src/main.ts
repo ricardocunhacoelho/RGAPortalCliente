@@ -27,7 +27,44 @@ import { ServiceProxyModule } from '@shared/service-proxies/service-proxy.module
 import { RootRoutingModule } from './root-routing.module';
 import { RootComponent } from './root.component';
 import { providePrimeNG } from 'primeng/config';
+import { definePreset } from '@primeng/themes';
 import Lara from '@primeng/themes/lara';
+
+const portalPreset = definePreset(Lara, {
+    semantic: {
+        focusRing: { color: 'var(--primary)' },
+        colorScheme: {
+            light: {
+                primary: {
+                    color: 'var(--primary)',
+                    contrastColor: 'var(--on-primary)',
+                    hoverColor: 'var(--primary-hover)',
+                    activeColor: 'var(--primary-hover)',
+                },
+                highlight: {
+                    background: 'var(--primary-light)',
+                    focusBackground: 'var(--primary-light)',
+                    color: 'var(--primary)',
+                    focusColor: 'var(--primary-hover)',
+                },
+                formField: {
+                    background: 'var(--surface)',
+                    borderColor: 'var(--border)',
+                    hoverBorderColor: 'var(--secondary)',
+                    focusBorderColor: 'var(--primary)',
+                    color: 'var(--dark)',
+                    placeholderColor: 'var(--muted)',
+                },
+                text: {
+                    color: 'var(--dark)',
+                    hoverColor: 'var(--primary)',
+                    mutedColor: 'var(--muted)',
+                    hoverMutedColor: 'var(--secondary)',
+                },
+            },
+        },
+    },
+});
 
 if (environment.production) {
     enableProdMode();
@@ -67,7 +104,8 @@ const bootstrap = () => {
             provideHttpClient(withInterceptorsFromDi()),
             providePrimeNG({
                 theme: {
-                    preset: Lara,
+                    preset: portalPreset,
+                    options: { darkModeSelector: false },
                 },
             }),
         ],

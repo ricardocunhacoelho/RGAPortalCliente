@@ -37,6 +37,7 @@
                             "src/assets/freeze-ui/freeze-ui.css",
                             "node_modules/@fortawesome/fontawesome-free/css/all.min.css",
                             "node_modules/admin-lte-css-only/css/adminlte.min.css",
+                            "src/shared/theme.css",
                             "src/shared/core.less"
                         ],
                         "scripts": [
@@ -140,6 +141,7 @@
                             "src/assets/freeze-ui/freeze-ui.css",
                             "node_modules/@fortawesome/fontawesome-free/css/all.min.css",
                             "node_modules/admin-lte-css-only/css/adminlte.min.css",
+                            "src/shared/theme.css",
                             "src/shared/core.less"
                         ],
                         "scripts": [

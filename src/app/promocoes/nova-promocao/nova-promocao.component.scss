@@ -17,12 +17,12 @@
         margin: 0 0 6px;
         font-size: 26px;
         font-weight: 700;
-        color: #172b4d;
+        color: var(--dark);
     }
 
     p {
         margin: 0;
-        color: #7a869a;
+        color: var(--muted);
         font-size: 13px;
     }
 }
@@ -31,10 +31,10 @@
 .btn-voltar {
     height: 38px;
     padding: 0 14px;
-    border: 1px solid #d9dee5;
+    border: 1px solid var(--border);
     border-radius: 6px;
-    background: #fff;
-    color: #344054;
+    background: var(--surface);
+    color: var(--secondary);
     cursor: pointer;
     font-size: 12px;
 
@@ -43,7 +43,7 @@
     }
 
     &:hover {
-        background: #f8f9fb;
+        background: var(--light);
     }
 }
 
@@ -64,8 +64,8 @@
 // ============================================================
 
 .card {
-    background: #fff;
-    border: 1px solid #e4e7eb;
+    background: var(--surface);
+    border: 1px solid var(--border);
     border-radius: 10px;
     padding: 22px;
 }
@@ -81,7 +81,7 @@
     gap: 12px;
     margin-bottom: 24px;
     padding-bottom: 16px;
-    border-bottom: 1px solid #e4e7eb;
+    border-bottom: 1px solid var(--border);
 }
 
 
@@ -89,8 +89,8 @@
     width: 40px;
     height: 40px;
     border-radius: 8px;
-    background: #eef4ff;
-    color: #031f4d;
+    background: var(--primary-light);
+    color: var(--primary);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -101,13 +101,13 @@
 .card-header h2 {
     margin: 0 0 3px;
     font-size: 16px;
-    color: #172b4d;
+    color: var(--dark);
 }
 
 
 .card-header p {
     margin: 0;
-    color: #8993a4;
+    color: var(--muted);
     font-size: 11px;
 }
 
@@ -124,7 +124,7 @@
         margin-bottom: 8px;
         font-size: 12px;
         font-weight: 600;
-        color: #344054;
+        color: var(--secondary);
     }
 
     > input {
@@ -132,14 +132,14 @@
         height: 42px;
         box-sizing: border-box;
         padding: 0 12px;
-        border: 1px solid #d9dee5;
+        border: 1px solid var(--border);
         border-radius: 6px;
         outline: none;
         font-size: 13px;
-        color: #344054;
+        color: var(--secondary);
 
         &:focus {
-            border-color: #031f4d;
+            border-color: var(--primary);
         }
     }
 }
@@ -159,14 +159,14 @@
 .clientes-contador {
     font-size: 10px;
     font-weight: 600;
-    color: #031f4d;
+    color: var(--primary);
 }
 
 
 .clientes-selecao {
-    border: 1px solid #d9dee5;
+    border: 1px solid var(--border);
     border-radius: 7px;
-    background: #fff;
+    background: var(--surface);
     overflow: hidden;
 }
 
@@ -179,7 +179,7 @@
     i {
         position: absolute;
         left: 13px;
-        color: #a1a5b7;
+        color: var(--muted);
         z-index: 2;
     }
 
@@ -205,15 +205,15 @@
     display: flex;
     justify-content: flex-end;
     padding: 7px 12px;
-    border-top: 1px solid #e4e7eb;
-    background: #fafbfc;
+    border-top: 1px solid var(--border);
+    background: var(--light);
 }
 
 
 .btn-selecionar-todos {
     border: none;
     background: transparent;
-    color: #031f4d;
+    color: var(--primary);
     font-size: 11px;
     font-weight: 600;
     cursor: pointer;
@@ -232,7 +232,7 @@
 .cliente-lista {
     max-height: 225px;
     overflow-y: auto;
-    border-top: 1px solid #e4e7eb;
+    border-top: 1px solid var(--border);
 }
 
 
@@ -247,9 +247,9 @@
     text-align: left;
 
     border: none;
-    border-bottom: 1px solid #f0f1f3;
+    border-bottom: 1px solid var(--secondary-light);
 
-    background: #fff;
+    background: var(--surface);
 
     cursor: pointer;
 
@@ -260,11 +260,11 @@
     }
 
     &:hover {
-        background: #f5f7fa;
+        background: var(--light);
     }
 
     &.selecionado {
-        background: #f3f7fd;
+        background: var(--primary-light);
     }
 
     &:disabled {
@@ -279,7 +279,7 @@
     min-width: 22px;
     margin-right: 5px;
 
-    color: #a1a5b7;
+    color: var(--muted);
 
     i {
         font-size: 15px;
@@ -290,7 +290,7 @@
 .cliente-item.selecionado {
 
     .cliente-check {
-        color: #031f4d;
+        color: var(--primary);
     }
 }
 
@@ -308,8 +308,8 @@
     align-items: center;
     justify-content: center;
 
-    background: #e9edf2;
-    color: #7e8299;
+    background: var(--secondary-light);
+    color: var(--muted);
 }
 
 
@@ -322,7 +322,7 @@
 .cliente-item-nome {
     font-size: 12px;
     font-weight: 600;
-    color: #3f4254;
+    color: var(--secondary);
 
     white-space: nowrap;
     overflow: hidden;
@@ -334,7 +334,7 @@
     margin-top: 2px;
 
     font-size: 10px;
-    color: #7e8299;
+    color: var(--muted);
 
     white-space: nowrap;
     overflow: hidden;
@@ -346,7 +346,7 @@
     margin-top: 3px;
 
     font-size: 10px;
-    color: #d92d20;
+    color: var(--danger);
 
     i {
         margin-right: 4px;
@@ -357,7 +357,7 @@
 .cliente-item-arrow {
     margin-left: 10px;
     font-size: 10px;
-    color: #b5b5c3;
+    color: var(--muted);
 }
 
 
@@ -366,7 +366,7 @@
     text-align: center;
 
     font-size: 12px;
-    color: #7e8299;
+    color: var(--muted);
 
     i {
         margin-right: 6px;
@@ -381,19 +381,19 @@
 
     border-radius: 5px;
 
-    background: #f3f7fd;
+    background: var(--primary-light);
 
     font-size: 10px;
-    color: #667085;
+    color: var(--muted);
 
     i {
         margin-right: 6px;
-        color: #031f4d;
+        color: var(--primary);
     }
 
     strong {
         margin-right: 3px;
-        color: #031f4d;
+        color: var(--primary);
     }
 }
 
@@ -419,7 +419,7 @@
 
     padding: 10px 12px;
 
-    border: 1px solid #e1e5ea;
+    border: 1px solid var(--border);
     border-radius: 7px;
 
     cursor: pointer;
@@ -427,12 +427,12 @@
     transition: .15s;
 
     &:hover {
-        background: #f8f9fb;
+        background: var(--light);
     }
 
     &.selecionado {
-        border-color: #031f4d;
-        background: #f5f8fd;
+        border-color: var(--primary);
+        background: var(--primary-light);
     }
 }
 
@@ -441,7 +441,7 @@
     width: 18px;
     height: 18px;
 
-    border: 2px solid #b8c0cc;
+    border: 2px solid var(--muted);
     border-radius: 50%;
 
     display: flex;
@@ -453,7 +453,7 @@
 
 
 .selecionado .radio {
-    border-color: #031f4d;
+    border-color: var(--primary);
 }
 
 
@@ -463,7 +463,7 @@
 
     border-radius: 50%;
 
-    background: #031f4d;
+    background: var(--primary);
 }
 
 
@@ -475,20 +475,20 @@
 
     strong {
         font-size: 12px;
-        color: #172b4d;
+        color: var(--dark);
     }
 
     span {
         margin-top: 3px;
 
-        color: #8993a4;
+        color: var(--muted);
         font-size: 10px;
     }
 }
 
 
 .template-promocao {
-    color: #f5a000;
+    color: var(--warning);
 }
 
 
@@ -498,7 +498,7 @@
 
     text-align: center;
 
-    color: #8993a4;
+    color: var(--muted);
     font-size: 12px;
 }
 
@@ -522,7 +522,7 @@
     span {
         display: block;
         font-size: 10px;
-        color: #8993a4;
+        color: var(--muted);
     }
 }
 
@@ -547,23 +547,23 @@
 
         padding: 0 12px;
 
-        border: 1px solid #d9dee5;
+        border: 1px solid var(--border);
         border-radius: 6px;
 
         outline: none;
 
         font-size: 12px;
-        color: #344054;
+        color: var(--secondary);
 
         &:focus {
-            border-color: #031f4d;
+            border-color: var(--primary);
         }
     }
 }
 
 
 .obrigatorio {
-    color: #d92d20;
+    color: var(--danger);
 }
 
 
@@ -572,21 +572,21 @@
 
     padding: 0 12px;
 
-    border: 1px solid #d9dee5;
+    border: 1px solid var(--border);
     border-radius: 6px;
 
-    background: #f8f9fb;
+    background: var(--light);
 
     display: flex;
     align-items: center;
 
-    color: #344054;
+    color: var(--secondary);
 
     font-size: 12px;
 
     i {
         margin-right: 8px;
-        color: #031f4d;
+        color: var(--primary);
     }
 
     span {
@@ -595,7 +595,7 @@
 
     small {
         margin-left: auto;
-        color: #8993a4;
+        color: var(--muted);
         font-size: 9px;
     }
 }
@@ -616,7 +616,7 @@
 
     gap: 12px;
 
-    color: #98a2b3;
+    color: var(--muted);
 
     font-size: 12px;
 
@@ -633,10 +633,10 @@
 
     overflow: hidden;
 
-    border: 1px solid #d9dee5;
+    border: 1px solid var(--border);
     border-radius: 10px;
 
-    background: #efeae2;
+    background: var(--message-background);
 }
 
 
@@ -648,9 +648,9 @@
 
     padding: 12px;
 
-    background: #031f4d;
+    background: var(--primary);
 
-    color: #fff;
+    color: var(--on-primary);
 }
 
 
@@ -660,8 +660,8 @@
 
     border-radius: 50%;
 
-    background: #fff;
-    color: #031f4d;
+    background: var(--surface);
+    color: var(--primary);
 
     display: flex;
     align-items: center;
@@ -712,12 +712,12 @@
 
     border-radius: 7px;
 
-    background: #dcf8c6;
+    background: var(--message-outgoing);
 
-    color: #303030;
+    color: var(--dark);
 
     box-shadow:
-        0 1px 1px rgba(0, 0, 0, .08);
+        0 1px 1px color-mix(in srgb, var(--dark) 08%, transparent);
 }
 
 
@@ -746,7 +746,7 @@
 
     font-size: 8px;
 
-    color: #7b8a76;
+    color: var(--muted);
 
     i {
         margin-left: 3px;
@@ -777,13 +777,13 @@
 
     padding: 10px;
 
-    border: 1px solid #e4e7eb;
+    border: 1px solid var(--border);
     border-radius: 6px;
 
-    background: #fafbfc;
+    background: var(--light);
 
     i {
-        color: #031f4d;
+        color: var(--primary);
         font-size: 15px;
     }
 
@@ -794,14 +794,14 @@
 
     strong {
         font-size: 12px;
-        color: #172b4d;
+        color: var(--dark);
         word-break: break-word;
     }
 
     span {
         margin-top: 2px;
         font-size: 9px;
-        color: #8993a4;
+        color: var(--muted);
     }
 }
 
@@ -836,14 +836,14 @@
 
 
 .btn-cancelar {
-    border: 1px solid #d9dee5;
+    border: 1px solid var(--border);
 
-    background: #fff;
+    background: var(--surface);
 
-    color: #344054;
+    color: var(--secondary);
 
     &:hover {
-        background: #f8f9fb;
+        background: var(--light);
     }
 
     &:disabled {
@@ -856,9 +856,9 @@
 .btn-criar {
     border: 0;
 
-    background: #031f4d;
+    background: var(--primary);
 
-    color: #fff;
+    color: var(--on-primary);
 
     &:disabled {
         opacity: .5;

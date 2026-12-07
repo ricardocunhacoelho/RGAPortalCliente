@@ -1,0 +1,30 @@
+:root {
+    /* Paleta da empresa. Use hexadecimal em --primary para o seletor de cores. */
+    --primary: #14643e;
+    --secondary: #495952;
+    --light: #f3f6f4;
+    --surface: #ffffff;
+    --dark: #192c23;
+    --on-primary: #ffffff;
+    --on-secondary: #ffffff;
+    --muted: #576860;
+    --border: #d8e1db;
+    --success: #23724b;
+    --warning: #8b570c;
+    --danger: #b42318;
+    --info: #286478;
+    --message-background: #efeae2;
+    --message-outgoing: #dcf8c6;
+
+    --primary-hover: color-mix(in srgb, var(--primary), var(--dark) 23%);
+    --primary-light: color-mix(in srgb, var(--primary) 9%, var(--surface));
+    --secondary-hover: color-mix(in srgb, var(--secondary), var(--dark) 25%);
+    --secondary-light: color-mix(in srgb, var(--secondary) 8%, var(--surface));
+    --success-light: color-mix(in srgb, var(--success) 10%, var(--surface));
+    --warning-light: color-mix(in srgb, var(--warning) 9%, var(--surface));
+    --warning-border: color-mix(in srgb, var(--warning) 38%, var(--surface));
+    --danger-light: color-mix(in srgb, var(--danger) 10%, var(--surface));
+    --info-light: color-mix(in srgb, var(--info) 10%, var(--surface));
+    --focus-ring: color-mix(in srgb, var(--primary) 32%, transparent);
+    --shadow-soft: 0 4px 16px color-mix(in srgb, var(--dark) 8%, transparent);
+}

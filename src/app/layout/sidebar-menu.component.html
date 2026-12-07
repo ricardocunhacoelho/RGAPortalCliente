@@ -1,5 +1,5 @@
 <nav class="mt-2">
-    <ul class="nav nav-pills nav-sidebar flex-column nav-flat" data-widget="treeview" role="menu"
+    <ul class="nav nav-pills nav-sidebar flex-column" data-widget="treeview" role="menu"
         data-accordion="false">
         @for (item of menuItems; track item) {
         <ng-container *ngTemplateOutlet="sidebarInner; context: { item: item }"></ng-container>

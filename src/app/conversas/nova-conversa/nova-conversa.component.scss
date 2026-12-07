@@ -4,7 +4,7 @@
     display: flex;
     flex-direction: column;
 
-    background: #fff;
+    background: var(--surface);
 }
 
 .nova-conversa-header {
@@ -14,7 +14,7 @@
     align-items: center;
     justify-content: space-between;
 
-    border-bottom: 1px solid #e4e6ef;
+    border-bottom: 1px solid var(--border);
 }
 
 .nova-conversa-header h3 {
@@ -23,7 +23,7 @@
     font-size: 18px;
     font-weight: 600;
 
-    color: #3f4254;
+    color: var(--secondary);
 }
 
 .nova-conversa-header p {
@@ -31,7 +31,7 @@
 
     font-size: 13px;
 
-    color: #7e8299;
+    color: var(--muted);
 }
 
 .nova-conversa-body {
@@ -47,7 +47,7 @@
 .form-group label {
     font-weight: 500;
 
-    color: #3f4254;
+    color: var(--secondary);
 }
 
 .new-client-option {
@@ -55,7 +55,7 @@
 
     margin-top: 10px;
 
-    border: 1px solid #e4e6ef;
+    border: 1px solid var(--border);
     border-radius: 6px;
 
     display: flex;
@@ -64,7 +64,7 @@
 
     font-size: 13px;
 
-    color: #7e8299;
+    color: var(--muted);
 }
 
 .new-client-option button {
@@ -89,11 +89,11 @@
 }
 
 .cliente-pesquisa {
-    border: 1px solid #e4e6ef;
+    border: 1px solid var(--border);
 
     border-radius: 6px;
 
-    background: #fff;
+    background: var(--surface);
 
     overflow: hidden;
 }
@@ -113,7 +113,7 @@
 
     left: 13px;
 
-    color: #a1a5b7;
+    color: var(--muted);
 
     z-index: 2;
 }
@@ -144,7 +144,7 @@
 
     overflow-y: auto;
 
-    border-top: 1px solid #e4e6ef;
+    border-top: 1px solid var(--border);
 }
 
 
@@ -153,9 +153,9 @@
 
     border: none;
 
-    border-bottom: 1px solid #f0f1f3;
+    border-bottom: 1px solid var(--secondary-light);
 
-    background: #fff;
+    background: var(--surface);
 
     padding: 10px 12px;
 
@@ -177,7 +177,7 @@
 
 
 .cliente-item:hover {
-    background: #f5f7fa;
+    background: var(--light);
 }
 
 
@@ -198,9 +198,9 @@
 
     justify-content: center;
 
-    background: #e9edf2;
+    background: var(--secondary-light);
 
-    color: #7e8299;
+    color: var(--muted);
 }
 
 
@@ -216,7 +216,7 @@
 
     font-weight: 600;
 
-    color: #3f4254;
+    color: var(--secondary);
 
     white-space: nowrap;
 
@@ -231,7 +231,7 @@
 
     font-size: 11px;
 
-    color: #7e8299;
+    color: var(--muted);
 
     white-space: nowrap;
 
@@ -246,7 +246,7 @@
 
     font-size: 11px;
 
-    color: #b5b5c3;
+    color: var(--muted);
 }
 
 
@@ -257,7 +257,7 @@
 
     font-size: 12px;
 
-    color: #7e8299;
+    color: var(--muted);
 }
 
 
@@ -273,7 +273,7 @@
 
     padding: 8px 12px;
 
-    border: 1px solid #3699ff;
+    border: 1px solid var(--primary);
 
     border-radius: 6px;
 
@@ -283,7 +283,7 @@
 
     justify-content: space-between;
 
-    background: #f8fbff;
+    background: var(--primary-light);
 }
 
 
@@ -313,9 +313,9 @@
 
     justify-content: center;
 
-    background: #e9edf2;
+    background: var(--secondary-light);
 
-    color: #7e8299;
+    color: var(--muted);
 }
 
 
@@ -324,7 +324,7 @@
 
     font-weight: 600;
 
-    color: #3f4254;
+    color: var(--secondary);
 }
 
 
@@ -333,5 +333,5 @@
 
     font-size: 11px;
 
-    color: #7e8299;
+    color: var(--muted);
 }

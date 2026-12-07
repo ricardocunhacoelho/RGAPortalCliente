@@ -28,7 +28,7 @@
 .page-subtitle {
     margin: 5px 0 0;
 
-    color: #7e8299;
+    color: var(--muted);
     font-size: 13px;
 }
 
@@ -43,9 +43,9 @@
 
     display: flex;
 
-    background: #fff;
+    background: var(--surface);
 
-    border: 1px solid #e4e6ef;
+    border: 1px solid var(--border);
     border-radius: 8px;
 
     overflow: hidden;
@@ -63,7 +63,7 @@
     display: flex;
     flex-direction: column;
 
-    border-right: 1px solid #e4e6ef;
+    border-right: 1px solid var(--border);
 }
 
 
@@ -74,7 +74,7 @@
 .conversas-search {
     padding: 15px;
 
-    border-bottom: 1px solid #e4e6ef;
+    border-bottom: 1px solid var(--border);
 }
 
 .search-wrapper {
@@ -87,7 +87,7 @@
     left: 12px;
     top: 11px;
 
-    color: #a1a5b7;
+    color: var(--muted);
 }
 
 .search-wrapper input {
@@ -95,13 +95,13 @@
 
     border-radius: 6px;
 
-    background: #f5f8fa;
-    border-color: #f5f8fa;
+    background: var(--light);
+    border-color: var(--light);
 }
 
 .search-wrapper input:focus {
-    background: #fff;
-    border-color: #d9e2ec;
+    background: var(--surface);
+    border-color: var(--border);
     box-shadow: none;
 }
 
@@ -126,7 +126,7 @@
 
     padding: 14px 15px;
 
-    border-bottom: 1px solid #eef0f3;
+    border-bottom: 1px solid var(--secondary-light);
 
     cursor: pointer;
 
@@ -134,11 +134,11 @@
 }
 
 .conversation-item:hover {
-    background: #f5f8fa;
+    background: var(--light);
 }
 
 .conversation-item.selected {
-    background: #eef5ff;
+    background: var(--primary-light);
 }
 
 
@@ -159,8 +159,8 @@
     align-items: center;
     justify-content: center;
 
-    background: #e8f0ff;
-    color: #1b5dbf;
+    background: var(--primary-light);
+    color: var(--primary);
 
     font-weight: 600;
     font-size: 15px;
@@ -191,7 +191,7 @@
 }
 
 .conversation-top strong {
-    color: #3f4254;
+    color: var(--secondary);
 
     font-size: 14px;
     font-weight: 600;
@@ -225,7 +225,7 @@
 // ============================================================
 
 .conversation-time {
-    color: #a1a5b7;
+    color: var(--muted);
 
     font-size: 11px;
 
@@ -249,8 +249,8 @@
 
     border-radius: 10px;
 
-    background: #1bc5bd;
-    color: #fff;
+    background: var(--success);
+    color: var(--on-primary);
 
     font-size: 10px;
     font-weight: 700;
@@ -271,7 +271,7 @@
 
     margin-top: 5px;
 
-    color: #7e8299;
+    color: var(--muted);
 
     font-size: 12px;
     line-height: 1.4;
@@ -286,7 +286,7 @@
 
     margin-right: 5px;
 
-    color: #a1a5b7;
+    color: var(--muted);
 
     font-size: 10px;
 }
@@ -297,12 +297,12 @@
 // ============================================================
 
 .conversation-item:has(.unread-badge) .conversation-top strong {
-    color: #181c32;
+    color: var(--dark);
     font-weight: 700;
 }
 
 .conversation-item:has(.unread-badge) .conversation-preview {
-    color: #3f4254;
+    color: var(--secondary);
     font-weight: 500;
 }
 
@@ -316,7 +316,7 @@
 
     text-align: center;
 
-    color: #7e8299;
+    color: var(--muted);
 }
 
 .empty-icon {
@@ -331,8 +331,8 @@
 
     border-radius: 50%;
 
-    background: #f1f3f6;
-    color: #7e8299;
+    background: var(--secondary-light);
+    color: var(--muted);
 
     font-size: 22px;
 }
@@ -340,7 +340,7 @@
 .empty-list h5 {
     margin-bottom: 7px;
 
-    color: #3f4254;
+    color: var(--secondary);
 }
 
 .empty-list p {
@@ -359,7 +359,7 @@
 
     text-align: center;
 
-    color: #7e8299;
+    color: var(--muted);
 
     font-size: 12px;
 }
@@ -375,7 +375,7 @@
 
     position: relative;
 
-    background: #f8f9fa;
+    background: var(--light);
 }
 
 
@@ -394,7 +394,7 @@
 
     text-align: center;
 
-    color: #7e8299;
+    color: var(--muted);
 }
 
 .empty-conversation-icon {
@@ -409,8 +409,8 @@
 
     border-radius: 50%;
 
-    background: #e9edf2;
-    color: #7e8299;
+    background: var(--secondary-light);
+    color: var(--muted);
 
     font-size: 30px;
 }
@@ -418,7 +418,7 @@
 .empty-conversation h3 {
     margin-bottom: 8px;
 
-    color: #3f4254;
+    color: var(--secondary);
 }
 
 .empty-conversation p {

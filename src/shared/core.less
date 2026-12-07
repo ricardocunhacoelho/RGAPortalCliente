@@ -15,7 +15,7 @@
 }
 
 .form-group.required .col-form-label:after {
-    color: #d00;
+    color: var(--danger);
     content: '*';
     position: absolute;
     margin-left: 3px;
@@ -73,5 +73,213 @@ table.table {
 .p-paginator .p-paginator-next,
 .p-paginator .p-paginator-last,
 .p-paginator .p-paginator-current {
-    color: #6c757d !important;
+    color: var(--muted) !important;
+}
+
+/* Estrutura e componentes do portal */
+body,
+body.login-page,
+.content-wrapper {
+    background-color: var(--light);
+    color: var(--dark);
+}
+
+.main-sidebar.sidebar-light-success,
+.main-footer,
+.login-card-body {
+    background-color: var(--surface);
+}
+
+.main-sidebar.sidebar-light-success {
+    border-right: 1px solid var(--border);
+    box-shadow: var(--shadow-soft);
+}
+
+.main-sidebar.sidebar-light-success .brand-link,
+.main-footer {
+    border-color: var(--border);
+}
+
+.main-footer,
+.login-card-body,
+.login-logo a {
+    color: var(--muted);
+}
+
+.login-logo img {
+    width: 220px;
+    max-width: 100%;
+    aspect-ratio: 3 / 1;
+    object-fit: cover;
+}
+
+.login-box > .card {
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow-soft);
+}
+
+.main-sidebar .nav-sidebar .nav-link {
+    width: auto;
+    margin: 2px 8px;
+    border-radius: 8px;
+}
+
+.sidebar-light-success .nav-sidebar > .nav-item > .nav-link,
+.sidebar-light-success .nav-treeview > .nav-item > .nav-link {
+    color: var(--secondary);
+}
+
+.sidebar-light-success .nav-sidebar > .nav-item > .nav-link:hover,
+.sidebar-light-success .nav-treeview > .nav-item > .nav-link:hover {
+    background-color: var(--light);
+    color: var(--primary);
+}
+
+.sidebar-light-success .nav-sidebar > .nav-item > .nav-link.active,
+.sidebar-light-success .nav-treeview > .nav-item > .nav-link.active {
+    background-color: var(--primary-light);
+    color: var(--primary);
+    font-weight: 700;
+    box-shadow: none;
+}
+
+a,
+a:hover,
+.page-link,
+.page-link:hover {
+    color: var(--primary);
+}
+
+.btn-primary,
+.btn-primary.disabled,
+.btn-primary:disabled,
+.page-item.active .page-link {
+    background-color: var(--primary);
+    border-color: var(--primary);
+    color: var(--on-primary);
+}
+
+.btn-primary:not(:disabled):not(.disabled):is(:hover, :focus, :active),
+.show > .btn-primary.dropdown-toggle {
+    background-color: var(--primary-hover);
+    border-color: var(--primary-hover);
+    color: var(--on-primary);
+}
+
+.btn-secondary,
+.btn-secondary.disabled,
+.btn-secondary:disabled,
+.bg-secondary,
+.badge-secondary {
+    background-color: var(--secondary) !important;
+    border-color: var(--secondary);
+    color: var(--on-secondary) !important;
+}
+
+.btn-secondary:not(:disabled):not(.disabled):is(:hover, :focus, :active),
+.show > .btn-secondary.dropdown-toggle {
+    background-color: var(--secondary-hover) !important;
+    border-color: var(--secondary-hover);
+}
+
+.btn-light {
+    background-color: var(--light);
+    border-color: var(--border);
+    color: var(--dark);
+}
+
+.btn-light:not(:disabled):not(.disabled):is(:hover, :focus, :active) {
+    background-color: var(--secondary-light);
+    border-color: var(--secondary);
+    color: var(--dark);
+}
+
+.btn-outline-secondary {
+    border-color: var(--border);
+    color: var(--secondary);
+}
+
+.btn-outline-secondary:not(:disabled):is(:hover, :active) {
+    background-color: var(--secondary);
+    border-color: var(--secondary);
+    color: var(--on-secondary);
+}
+
+.btn-outline-danger {
+    border-color: var(--danger);
+    color: var(--danger);
+}
+
+.btn-outline-danger:not(:disabled):is(:hover, :active),
+.bg-danger {
+    background-color: var(--danger) !important;
+    border-color: var(--danger);
+    color: var(--surface);
+}
+
+.btn-warning,
+.btn-warning:not(:disabled):not(.disabled):is(:hover, :focus, :active) {
+    background-color: var(--warning-light);
+    border-color: var(--warning-border);
+    color: var(--warning);
+}
+
+.text-primary {
+    color: var(--primary) !important;
+}
+
+.text-muted {
+    color: var(--muted) !important;
+}
+
+.text-danger {
+    color: var(--danger) !important;
+}
+
+.text-info {
+    color: var(--info) !important;
+}
+
+.alert-info {
+    background-color: var(--info-light);
+    border-color: var(--info);
+    color: var(--info);
+}
+
+.badge-success {
+    background-color: var(--success);
+    color: var(--surface);
+}
+
+.form-control,
+.input-group-text,
+.custom-select,
+.page-link {
+    border-color: var(--border);
+}
+
+.form-control:focus,
+.custom-select:focus,
+.custom-control-input:focus ~ .custom-control-label::before {
+    border-color: var(--primary);
+}
+
+.custom-control-input:checked ~ .custom-control-label::before {
+    background-color: var(--primary);
+    border-color: var(--primary);
+}
+
+.btn:focus,
+.btn:not(:disabled):not(.disabled):active:focus,
+.form-control:focus,
+.custom-select:focus,
+.custom-control-input:focus ~ .custom-control-label::before,
+.page-link:focus {
+    box-shadow: 0 0 0 0.2rem var(--focus-ring);
+}
+
+.swal2-popup .swal2-styled.swal2-confirm {
+    background-color: var(--primary);
+    color: var(--on-primary);
 }
