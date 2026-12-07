@@ -1,49 +1,21 @@
-.brand-link {
-    height: 110px;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    padding: 12px 15px;
-
-    text-decoration: none;
-
-    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-
-    overflow: hidden;
-
-    transition: background 0.2s ease;
-}
-
-.brand-logo {
-    width: 175px;
-    height: auto;
-
-    max-height: 90px;
-
-    object-fit: contain;
-
+:host {
     display: block;
 }
 
-/* Hover */
-.brand-link:hover {
-    background: rgba(255, 255, 255, 0.04);
+.brand-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 110px;
+    padding: 12px;
+    overflow: hidden;
 }
 
-
-/* ============================================================
-   SIDEBAR RECOLHIDA
-   ============================================================ */
-
-body.sidebar-collapse .brand-link {
-    height: 70px;
-
-    padding: 8px;
-}
-
-body.sidebar-collapse .brand-logo {
-    width: 45px;
-    max-height: 50px;
+.brand-logo {
+    display: block;
+    width: 100%;
+    max-width: 225px;
+    aspect-ratio: 3 / 1;
+    object-fit: cover;
 }
