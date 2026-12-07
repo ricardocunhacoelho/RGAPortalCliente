@@ -1,4 +1,6 @@
 import { platformBrowserDynamic } from '@angular/platform-browser-dynamic';
+import { registerLocaleData } from '@angular/common';
+import localePt from '@angular/common/locales/pt';
 import {
     enableProdMode,
     provideExperimentalZonelessChangeDetection,
@@ -116,4 +118,6 @@ const bootstrap = () => {
  * https://medium.com/@beeman/tutorial-enable-hrm-in-angular-cli-apps-1b0d13b80130#.sa87zkloh
  */
 
+// The BRL currency pipes require Portuguese data even when the UI uses another language.
+registerLocaleData(localePt);
 bootstrap(); // Regular bootstrap
